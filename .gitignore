@@ -1,0 +1,43 @@
+# Build directories
+build/
+cmake-build-*/
+dist/
+out/
+
+# IDE and editor files
+.vscode/
+.gemini/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.user
+*.pro.user
+
+# CMake
+CMakeUserPresets.json
+cmake_install.cmake
+CMakeCache.txt
+
+# Compilation artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.exe
+*.ilk
+*.pdb
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# OS-specific
+.DS_Store
+Thumbs.db
